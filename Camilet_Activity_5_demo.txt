@@ -1,0 +1,8 @@
+from pathlib import Path
+
+file_path = Path.home() / "Documents" / "demo.txt"
+
+with open(file_path, "w", encoding="utf-8") as f:
+    f.write("TEST FILE CREATED")
+
+print("Created at:", file_path)
